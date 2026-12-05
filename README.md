@@ -29,3 +29,18 @@ start frontend/index.html
 - **GitHub Repository**: https://github.com/Karthik6-cpu/VISTA-Bench-Visual-Intelligence-Stress-Testing-Automated-Benchmark-Generation
 - **Judge Mode (Local)**: `http://127.0.0.1:8000/judge`
 - **Research Dashboard (Local)**: `http://127.0.0.1:8000/`
+
+## Live Online Deployment (Render)
+- **Live Research Dashboard**: https://vista-bench.onrender.com
+- **Live Judge Mode**: https://vista-bench.onrender.com/judge
+
+## Local Startup & Test Commands (Windows)
+```powershell
+git clone https://github.com/Karthik6-cpu/VISTA-Bench-Visual-Intelligence-Stress-Testing-Automated-Benchmark-Generation.git
+cd VISTA-Bench-Visual-Intelligence-Stress-Testing-Automated-Benchmark-Generation
+py -m pip install -r requirements.txt
+py -m pytest backend/tests/ -v
+py -m uvicorn backend.app.main:app --reload --port 8000
+```
+- **Local Research Dashboard**: `http://127.0.0.1:8000/`
+- **Local Judge Mode**: `http://127.0.0.1:8000/judge`
