@@ -24,3 +24,8 @@ py -m pytest backend/tests/test_vista_bench.py -v
 py vista_cli.py demo --count 2 --seed 2026
 start frontend/index.html
 ```
+
+## Published Repository & Live Demo
+- **GitHub Repository**: https://github.com/Karthik6-cpu/VISTA-Bench-Visual-Intelligence-Stress-Testing-Automated-Benchmark-Generation
+- **Judge Mode (Local)**: `http://127.0.0.1:8000/judge`
+- **Research Dashboard (Local)**: `http://127.0.0.1:8000/`
