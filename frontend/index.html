@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VISTA-Bench — Visual Intelligence Stress-Testing Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased flex min-h-screen">
+  <!-- Sidebar -->
+  <aside class="w-64 bg-white border-r border-slate-200 flex flex-col shrink-0">
+    <div class="p-5 border-b border-slate-200 flex items-center gap-3">
+      <div class="w-9 h-9 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold">V</div>
+      <div>
+        <div class="font-semibold text-slate-900 text-sm">VISTA-Bench</div>
+        <div class="text-[11px] text-slate-500">Research Platform v1.0</div>
+      </div>
+    </div>
+    <nav class="p-3 space-y-1 flex-1 text-sm" id="nav-links">
+      <button onclick="showTab('overview')" data-tab="overview" class="nav-btn w-full text-left px-3 py-2 rounded-lg font-medium bg-indigo-50 text-indigo-700">Overview Dashboard</button>
+      <button onclick="showTab('studio')" data-tab="studio" class="nav-btn w-full text-left px-3 py-2 rounded-lg font-medium text-slate-600 hover:bg-slate-100">Scene &amp; Question Studio</button>
+      <button onclick="showTab('experiments')" data-tab="experiments" class="nav-btn w-full text-left px-3 py-2 rounded-lg font-medium text-slate-600 hover:bg-slate-100">Experiment Lab</button>
+      <button onclick="showTab('evaluation')" data-tab="evaluation" class="nav-btn w-full text-left px-3 py-2 rounded-lg font-medium text-slate-600 hover:bg-slate-100">Model Evaluation</button>
+      <button onclick="showTab('harbor')" data-tab="harbor" class="nav-btn w-full text-left px-3 py-2 rounded-lg font-medium text-slate-600 hover:bg-slate-100">Harbor Task Manager</button>
+    </nav>
+    <div class="p-4 border-t border-slate-200 text-[11px] text-slate-500">
+      <div>Repo: <code>pallets/click</code></div>
+      <div>Commit: <code>08b803c</code></div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="bg-white border-b border-slate-200 px-6 py-3.5 flex items-center justify-between">
+      <div class="text-sm text-slate-600">Beyond Seeing: Measuring What Vision Models Truly Understand</div>
+      <div class="flex items-center gap-2 text-xs">
+        <span id="api-status" class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">API Connected</span>
+        <span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">Harbor v0.25.x</span>
+      </div>
+    </header>
+
+    <main class="p-6 max-w-6xl w-full mx-auto space-y-6">
+      <!-- OVERVIEW -->
+      <section id="tab-overview" class="tab-panel space-y-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="kpi-grid"></div>
+        <div class="bg-white rounded-xl border border-slate-200 p-5">
+          <h2 class="text-sm font-semibold text-slate-900 mb-3">System Readiness &amp; Verification Status</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+            <div class="p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800"><strong>Mock Evaluation:</strong> Operational (MockVisionAdapter)</div>
+            <div class="p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800"><strong>Package Validation:</strong> 17 Harbor v0.25.x packages verified</div>
+            <div class="p-3 rounded-lg bg-amber-50 border border-amber-200 text-amber-800"><strong>Live Model Evaluation:</strong> Requires OPENAI_API_KEY or GEMINI_API_KEY in .env</div>
+            <div class="p-3 rounded-lg bg-amber-50 border border-amber-200 text-amber-800"><strong>Harbor Container Execution:</strong> Blocked (Docker / Harbor CLI not installed on host)</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE STUDIO -->
+      <section id="tab-studio" class="tab-panel hidden space-y-6">
+        <div class="bg-white rounded-xl border border-slate-200 p-5">
+          <h2 class="text-sm font-semibold text-slate-900 mb-4">Procedural Scene &amp; Question Generator</h2>
+          <form onsubmit="generateScene(event)" class="grid grid-cols-2 md:grid-cols-5 gap-3 text-xs">
+            <div>
+              <label class="block text-slate-500 mb-1">Family</label>
+              <select id="gen-family" class="w-full border border-slate-300 rounded-lg px-2.5 py-1.5">
+                <option value="surface">Surface Inspection</option>
+                <option value="pcb">PCB Inspection</option>
+                <option value="assembly">Mechanical Assembly</option>
+                <option value="inventory">Inventory Arrangement</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-slate-500 mb-1">Difficulty</label>
+              <select id="gen-diff" class="w-full border border-slate-300 rounded-lg px-2.5 py-1.5">
+                <option value="easy">Easy</option>
+                <option value="medium" selected>Medium</option>
+                <option value="hard">Hard</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-slate-500 mb-1">Seed</label>
+              <input id="gen-seed" type="number" value="2026" class="w-full border border-slate-300 rounded-lg px-2.5 py-1.5" />
+            </div>
+            <div>
+              <label class="block text-slate-500 mb-1">Occlusion (0-0.6)</label>
+              <input id="gen-occ" type="number" step="0.1" min="0" max="0.6" value="0.0" class="w-full border border-slate-300 rounded-lg px-2.5 py-1.5" />
+            </div>
+            <div class="flex items-end">
+              <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-lg px-3 py-2">Generate Scene</button>
+            </div>
+          </form>
+        </div>
+        <div id="studio-result" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </section>
+
+      <!-- EXPERIMENTS -->
+      <section id="tab-experiments" class="tab-panel hidden space-y-4">
+        <div class="bg-amber-50 border border-amber-200 text-amber-800 text-xs rounded-lg p-3">
+          <strong>Scientific Notice:</strong> Results below were produced by <code>MockVisionAdapter</code> (<strong>MOCK BASELINE / PIPELINE VALIDATION</strong>) and must not be interpreted as real VLM visual sensitivity.
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+          <table class="w-full text-xs text-left">
+            <thead class="bg-slate-50 border-b border-slate-200 text-slate-600">
+              <tr><th class="p-3">Experiment</th><th class="p-3">Variable</th><th class="p-3">Value</th><th class="p-3">Scenes</th><th class="p-3">Questions</th><th class="p-3">Accuracy</th><th class="p-3">Provider</th></tr>
+            </thead>
+            <tbody id="exp-tbody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- EVALUATION -->
+      <section id="tab-evaluation" class="tab-panel hidden space-y-4">
+        <div class="bg-white rounded-xl border border-slate-200 p-5 flex items-center justify-between">
+          <div>
+            <h2 class="text-sm font-semibold text-slate-900">Run Offline Evaluation (MockVisionAdapter)</h2>
+            <p class="text-xs text-slate-500">Evaluates all generated scenes in <code>datasets/annotations/</code>.</p>
+          </div>
+          <button onclick="runEvaluation()" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-medium px-4 py-2 rounded-lg">Run Mock Evaluation</button>
+        </div>
+        <pre id="eval-output" class="bg-white rounded-xl border border-slate-200 p-4 text-xs overflow-x-auto max-h-96"></pre>
+      </section>
+
+      <!-- HARBOR -->
+      <section id="tab-harbor" class="tab-panel hidden space-y-4">
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+          <table class="w-full text-xs text-left">
+            <thead class="bg-slate-50 border-b border-slate-200 text-slate-600">
+              <tr><th class="p-3">Task ID</th><th class="p-3">Structure Valid</th><th class="p-3">Execution Status</th></tr>
+            </thead>
+            <tbody id="harbor-tbody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function showTab(name) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('tab-' + name).classList.remove('hidden');
+      document.querySelectorAll('.nav-btn').forEach(b => {
+        b.classList.remove('bg-indigo-50', 'text-indigo-700');
+        b.classList.add('text-slate-600');
+      });
+      const active = document.querySelector(`[data-tab="${name}"]`);
+      active.classList.add('bg-indigo-50', 'text-indigo-700');
+      active.classList.remove('text-slate-600');
+    }
+
+    async function loadDashboard() {
+      const res = await fetch('/api/dashboard');
+      const d = await res.json();
+      document.getElementById('kpi-grid').innerHTML = [
+        ['Generated Images', d.total_images, 'Procedural PNGs'],
+        ['Annotations', d.total_annotations, 'SHA-256 Verified'],
+        ['Harbor Packages', d.total_harbor_packages, 'v0.25.x Compliant'],
+        ['Experiment Conditions', d.total_experiment_conditions, '4 Controlled Studies']
+      ].map(([k, v, s]) => `
+        <div class="bg-white rounded-xl p-4 border border-slate-200">
+          <div class="text-xs text-slate-500">${k}</div>
+          <div class="text-2xl font-bold text-slate-900 mt-1">${v}</div>
+          <div class="text-xs text-indigo-600 mt-1">${s}</div>
+        </div>
+      `).join('');
+    }
+
+    async function generateScene(e) {
+      e.preventDefault();
+      const body = {
+        family: document.getElementById('gen-family').value,
+        difficulty: document.getElementById('gen-diff').value,
+        seed: parseInt(document.getElementById('gen-seed').value, 10),
+        occlusion_level: parseFloat(document.getElementById('gen-occ').value)
+      };
+      const res = await fetch('/api/scenes/generate', {
+        method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)
+      });
+      const data = await res.json();
+      document.getElementById('studio-result').innerHTML = `
+        <div class="bg-white rounded-xl border border-slate-200 p-4">
+          <img src="${data.image_url}" class="w-full rounded-lg border border-slate-200" />
+          <div class="text-xs text-slate-500 mt-2">Scene ID: <code>${data.scene.scene_id}</code> | Objects: ${data.scene.objects.length}</div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-4 space-y-2">
+          <h3 class="text-xs font-semibold text-slate-900">Generated Questions (${data.questions.length})</h3>
+          ${data.questions.map(q => `
+            <div class="p-2.5 rounded-lg bg-slate-50 border border-slate-200 text-xs">
+              <div class="font-medium text-indigo-700">${q.capability}</div>
+              <div class="text-slate-700 mt-0.5">${q.prompt}</div>
+              <div class="text-slate-500 mt-1">Ref Answer: <code>${JSON.stringify(q.reference_answer)}</code></div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+      loadDashboard();
+    }
+
+    async function loadExperiments() {
+      const res = await fetch('/api/experiments');
+      const d = await res.json();
+      document.getElementById('exp-tbody').innerHTML = d.rows.map(r => `
+        <tr>
+          <td class="p-3 font-medium">${r.experiment}</td>
+          <td class="p-3">${r.variable}</td>
+          <td class="p-3"><code>${r.value}</code></td>
+          <td class="p-3">${r.scenes}</td>
+          <td class="p-3">${r.questions}</td>
+          <td class="p-3 font-semibold">${(parseFloat(r.accuracy) * 100).toFixed(1)}%</td>
+          <td class="p-3"><span class="px-2 py-0.5 rounded bg-slate-100">${r.provider}</span></td>
+        </tr>
+      `).join('');
+    }
+
+    async function runEvaluation() {
+      const res = await fetch('/api/evaluations/run', {
+        method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({provider: 'mock', model_id: 'mock-vision-v1', seed: 2026})
+      });
+      const d = await res.json();
+      document.getElementById('eval-output').textContent = JSON.stringify(d, null, 2);
+    }
+
+    async function loadHarbor() {
+      const res = await fetch('/api/harbor/tasks');
+      const d = await res.json();
+      document.getElementById('harbor-tbody').innerHTML = d.tasks.map(t => `
+        <tr>
+          <td class="p-3 font-mono">${t.task_id}</td>
+          <td class="p-3">${t.structure_valid ? '<span class="text-emerald-600 font-medium">PASS</span>' : '<span class="text-red-600">FAIL</span>'}</td>
+          <td class="p-3 text-amber-700">${t.execution_status}</td>
+        </tr>
+      `).join('');
+    }
+
+    loadDashboard();
+    loadExperiments();
+    loadHarbor();
+  </script>
+</body>
+</html>

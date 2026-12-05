@@ -1,0 +1,382 @@
+{
+  "model_id": "mock-vision-v1",
+  "provider": "mock",
+  "total_questions": 25,
+  "correct": 21,
+  "accuracy": 0.84,
+  "per_capability": {
+    "object_counting": 1.0,
+    "fine_grained_classification": 0.8333,
+    "comparative_reasoning": 0.6,
+    "visual_localization": 0.8333,
+    "absence_detection": 1.0
+  },
+  "failure_distribution": {
+    "spatial_relationship_error": 2,
+    "fine_grained_classification_error": 1,
+    "localization_error": 1
+  },
+  "records": [
+    {
+      "question_id": "inventory_2026_640x480_q_count",
+      "capability": "object_counting",
+      "family": "inventory",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": 5,
+      "predicted_answer": 5,
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.25
+    },
+    {
+      "question_id": "inventory_2026_640x480_q_class",
+      "capability": "fine_grained_classification",
+      "family": "inventory",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "damaged_label, empty_slot, misplaced_box",
+      "predicted_answer": "damaged_label, empty_slot, misplaced_box",
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.01
+    },
+    {
+      "question_id": "inventory_2026_640x480_q_compare",
+      "capability": "comparative_reasoning",
+      "family": "inventory",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "right",
+      "predicted_answer": "right",
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "inventory_2026_640x480_q_loc",
+      "capability": "visual_localization",
+      "family": "inventory",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": [
+        110.0,
+        106.0
+      ],
+      "predicted_answer": [
+        110.0,
+        106.0
+      ],
+      "correct": true,
+      "coord_error_px": 0.0,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "pcb_2026_640x480_q_count",
+      "capability": "object_counting",
+      "family": "pcb",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": 5,
+      "predicted_answer": 5,
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "pcb_2026_640x480_q_class",
+      "capability": "fine_grained_classification",
+      "family": "pcb",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "misplaced_component, missing_component, solder_bridge",
+      "predicted_answer": "misplaced_component, missing_component, solder_bridge",
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "pcb_2026_640x480_q_compare",
+      "capability": "comparative_reasoning",
+      "family": "pcb",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "left",
+      "predicted_answer": "right",
+      "correct": false,
+      "coord_error_px": null,
+      "failure_category": "spatial_relationship_error",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "pcb_2026_640x480_q_loc",
+      "capability": "visual_localization",
+      "family": "pcb",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": [
+        405.0,
+        128.0
+      ],
+      "predicted_answer": [
+        405.0,
+        128.0
+      ],
+      "correct": true,
+      "coord_error_px": 0.0,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "pcb_2026_640x480_q_missing",
+      "capability": "absence_detection",
+      "family": "pcb",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "IC-07, RE-01",
+      "predicted_answer": "IC-07, RE-01",
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "pcb_2027_640x480_q_count",
+      "capability": "object_counting",
+      "family": "pcb",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": 6,
+      "predicted_answer": 6,
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "pcb_2027_640x480_q_class",
+      "capability": "fine_grained_classification",
+      "family": "pcb",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "misplaced_component, missing_component, rotated_component, solder_bridge",
+      "predicted_answer": "unknown_defect",
+      "correct": false,
+      "coord_error_px": null,
+      "failure_category": "fine_grained_classification_error",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "pcb_2027_640x480_q_loc",
+      "capability": "visual_localization",
+      "family": "pcb",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": [
+        405.0,
+        254.0
+      ],
+      "predicted_answer": [
+        450.0,
+        219.0
+      ],
+      "correct": false,
+      "coord_error_px": 57.01,
+      "failure_category": "localization_error",
+      "latency_ms": 0.01
+    },
+    {
+      "question_id": "pcb_2027_640x480_q_missing",
+      "capability": "absence_detection",
+      "family": "pcb",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "RE-01",
+      "predicted_answer": "RE-01",
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_2026_640x480_q_count",
+      "capability": "object_counting",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": 5,
+      "predicted_answer": 5,
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_2026_640x480_q_class",
+      "capability": "fine_grained_classification",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "corrosion_patch, dent, hairline_crack, scratch",
+      "predicted_answer": "corrosion_patch, dent, hairline_crack, scratch",
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_2026_640x480_q_compare",
+      "capability": "comparative_reasoning",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "right",
+      "predicted_answer": "left",
+      "correct": false,
+      "coord_error_px": null,
+      "failure_category": "spatial_relationship_error",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_2026_640x480_q_loc",
+      "capability": "visual_localization",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": [
+        174.0,
+        121.5
+      ],
+      "predicted_answer": [
+        174.0,
+        121.5
+      ],
+      "correct": true,
+      "coord_error_px": 0.0,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_2027_640x480_q_count",
+      "capability": "object_counting",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": 5,
+      "predicted_answer": 5,
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_2027_640x480_q_class",
+      "capability": "fine_grained_classification",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "hairline_crack, pitting",
+      "predicted_answer": "hairline_crack, pitting",
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_2027_640x480_q_compare",
+      "capability": "comparative_reasoning",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "right",
+      "predicted_answer": "right",
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_2027_640x480_q_loc",
+      "capability": "visual_localization",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": [
+        237.5,
+        415.5
+      ],
+      "predicted_answer": [
+        237.5,
+        415.5
+      ],
+      "correct": true,
+      "coord_error_px": 0.0,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_9001_640x480_q_count",
+      "capability": "object_counting",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": 5,
+      "predicted_answer": 5,
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_9001_640x480_q_class",
+      "capability": "fine_grained_classification",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "corrosion_patch, hairline_crack, scratch",
+      "predicted_answer": "corrosion_patch, hairline_crack, scratch",
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_9001_640x480_q_compare",
+      "capability": "comparative_reasoning",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": "right",
+      "predicted_answer": "right",
+      "correct": true,
+      "coord_error_px": null,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    },
+    {
+      "question_id": "surface_9001_640x480_q_loc",
+      "capability": "visual_localization",
+      "family": "surface",
+      "model_id": "mock-vision-v1",
+      "provider": "mock",
+      "reference_answer": [
+        112.0,
+        166.0
+      ],
+      "predicted_answer": [
+        112.0,
+        166.0
+      ],
+      "correct": true,
+      "coord_error_px": 0.0,
+      "failure_category": "none",
+      "latency_ms": 0.0
+    }
+  ]
+}

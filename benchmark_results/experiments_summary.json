@@ -1,0 +1,110 @@
+[
+  {
+    "experiment": "contrast_vs_accuracy",
+    "variable": "difficulty",
+    "value": "easy",
+    "scenes": 10,
+    "questions": 40,
+    "accuracy": 0.8,
+    "provider": "mock"
+  },
+  {
+    "experiment": "contrast_vs_accuracy",
+    "variable": "difficulty",
+    "value": "medium",
+    "scenes": 10,
+    "questions": 40,
+    "accuracy": 0.8,
+    "provider": "mock"
+  },
+  {
+    "experiment": "contrast_vs_accuracy",
+    "variable": "difficulty",
+    "value": "hard",
+    "scenes": 10,
+    "questions": 38,
+    "accuracy": 0.7895,
+    "provider": "mock"
+  },
+  {
+    "experiment": "occlusion_vs_counting",
+    "variable": "occlusion_level",
+    "value": "0.0",
+    "scenes": 10,
+    "questions": 10,
+    "accuracy": 0.8,
+    "provider": "mock"
+  },
+  {
+    "experiment": "occlusion_vs_counting",
+    "variable": "occlusion_level",
+    "value": "0.25",
+    "scenes": 10,
+    "questions": 10,
+    "accuracy": 0.8,
+    "provider": "mock"
+  },
+  {
+    "experiment": "occlusion_vs_counting",
+    "variable": "occlusion_level",
+    "value": "0.5",
+    "scenes": 10,
+    "questions": 10,
+    "accuracy": 0.8,
+    "provider": "mock"
+  },
+  {
+    "experiment": "resolution_vs_localization",
+    "variable": "resolution",
+    "value": "320x240",
+    "scenes": 10,
+    "questions": 10,
+    "accuracy": 0.8,
+    "provider": "mock"
+  },
+  {
+    "experiment": "resolution_vs_localization",
+    "variable": "resolution",
+    "value": "640x480",
+    "scenes": 10,
+    "questions": 10,
+    "accuracy": 0.8,
+    "provider": "mock"
+  },
+  {
+    "experiment": "resolution_vs_localization",
+    "variable": "resolution",
+    "value": "1024x768",
+    "scenes": 10,
+    "questions": 10,
+    "accuracy": 0.8,
+    "provider": "mock"
+  },
+  {
+    "experiment": "density_vs_counting",
+    "variable": "defect_density",
+    "value": "0.2",
+    "scenes": 10,
+    "questions": 10,
+    "accuracy": 0.8,
+    "provider": "mock"
+  },
+  {
+    "experiment": "density_vs_counting",
+    "variable": "defect_density",
+    "value": "0.5",
+    "scenes": 10,
+    "questions": 10,
+    "accuracy": 0.8,
+    "provider": "mock"
+  },
+  {
+    "experiment": "density_vs_counting",
+    "variable": "defect_density",
+    "value": "0.9",
+    "scenes": 10,
+    "questions": 10,
+    "accuracy": 0.8,
+    "provider": "mock"
+  }
+]

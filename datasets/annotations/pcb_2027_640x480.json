@@ -1,0 +1,366 @@
+{
+  "checksum": "1f9d7e50c720129dec5fe62b8d72634708ba01dfac0c0b5d432eb773a57f56b5",
+  "difficulty": "medium",
+  "family": "pcb",
+  "generator_version": "1.0.0",
+  "height": 480,
+  "image_path": "datasets\\images\\pcb_2027_640x480.png",
+  "objects": [
+    {
+      "area": 576,
+      "attributes": {
+        "is_defective": true,
+        "slot": "R1C1"
+      },
+      "bbox": [
+        127,
+        120,
+        163,
+        136
+      ],
+      "category": "defect",
+      "center": [
+        145.0,
+        128.0
+      ],
+      "center_norm": [
+        0.2266,
+        0.2667
+      ],
+      "class_name": "resistor",
+      "defect_type": "missing_component",
+      "object_id": "RE-01",
+      "orientation_deg": 0.0,
+      "region": "top-left",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 576,
+      "attributes": {
+        "is_defective": true,
+        "slot": "R1C2"
+      },
+      "bbox": [
+        257,
+        120,
+        293,
+        136
+      ],
+      "category": "defect",
+      "center": [
+        275.0,
+        128.0
+      ],
+      "center_norm": [
+        0.4297,
+        0.2667
+      ],
+      "class_name": "capacitor",
+      "defect_type": "rotated_component",
+      "object_id": "CA-02",
+      "orientation_deg": 45.0,
+      "region": "top-left",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 1196,
+      "attributes": {
+        "is_defective": false,
+        "slot": "R1C3"
+      },
+      "bbox": [
+        382,
+        115,
+        428,
+        141
+      ],
+      "category": "component",
+      "center": [
+        405.0,
+        128.0
+      ],
+      "center_norm": [
+        0.6328,
+        0.2667
+      ],
+      "class_name": "ic",
+      "defect_type": null,
+      "object_id": "IC-03",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 576,
+      "attributes": {
+        "is_defective": true,
+        "slot": "R1C4"
+      },
+      "bbox": [
+        533,
+        132,
+        569,
+        148
+      ],
+      "category": "defect",
+      "center": [
+        551.0,
+        140.0
+      ],
+      "center_norm": [
+        0.8609,
+        0.2917
+      ],
+      "class_name": "diode",
+      "defect_type": "misplaced_component",
+      "object_id": "DI-04",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 576,
+      "attributes": {
+        "is_defective": false,
+        "slot": "R2C1"
+      },
+      "bbox": [
+        127,
+        246,
+        163,
+        262
+      ],
+      "category": "component",
+      "center": [
+        145.0,
+        254.0
+      ],
+      "center_norm": [
+        0.2266,
+        0.5292
+      ],
+      "class_name": "resistor",
+      "defect_type": null,
+      "object_id": "RE-05",
+      "orientation_deg": 0.0,
+      "region": "bottom-left",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 576,
+      "attributes": {
+        "is_defective": false,
+        "slot": "R2C2"
+      },
+      "bbox": [
+        257,
+        246,
+        293,
+        262
+      ],
+      "category": "component",
+      "center": [
+        275.0,
+        254.0
+      ],
+      "center_norm": [
+        0.4297,
+        0.5292
+      ],
+      "class_name": "capacitor",
+      "defect_type": null,
+      "object_id": "CA-06",
+      "orientation_deg": 0.0,
+      "region": "bottom-left",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 1196,
+      "attributes": {
+        "is_defective": true,
+        "slot": "R2C3"
+      },
+      "bbox": [
+        382,
+        241,
+        428,
+        267
+      ],
+      "category": "defect",
+      "center": [
+        405.0,
+        254.0
+      ],
+      "center_norm": [
+        0.6328,
+        0.5292
+      ],
+      "class_name": "ic",
+      "defect_type": "rotated_component",
+      "object_id": "IC-07",
+      "orientation_deg": 15.0,
+      "region": "bottom-right",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 576,
+      "attributes": {
+        "is_defective": true,
+        "slot": "R2C4"
+      },
+      "bbox": [
+        501,
+        258,
+        537,
+        274
+      ],
+      "category": "defect",
+      "center": [
+        519.0,
+        266.0
+      ],
+      "center_norm": [
+        0.8109,
+        0.5542
+      ],
+      "class_name": "diode",
+      "defect_type": "misplaced_component",
+      "object_id": "DI-08",
+      "orientation_deg": 0.0,
+      "region": "bottom-right",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 576,
+      "attributes": {
+        "is_defective": true,
+        "slot": "R3C1"
+      },
+      "bbox": [
+        127,
+        372,
+        163,
+        388
+      ],
+      "category": "defect",
+      "center": [
+        145.0,
+        380.0
+      ],
+      "center_norm": [
+        0.2266,
+        0.7917
+      ],
+      "class_name": "resistor",
+      "defect_type": "solder_bridge",
+      "object_id": "RE-09",
+      "orientation_deg": 0.0,
+      "region": "bottom-left",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 576,
+      "attributes": {
+        "is_defective": false,
+        "slot": "R3C2"
+      },
+      "bbox": [
+        257,
+        372,
+        293,
+        388
+      ],
+      "category": "component",
+      "center": [
+        275.0,
+        380.0
+      ],
+      "center_norm": [
+        0.4297,
+        0.7917
+      ],
+      "class_name": "capacitor",
+      "defect_type": null,
+      "object_id": "CA-10",
+      "orientation_deg": 0.0,
+      "region": "bottom-left",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 1196,
+      "attributes": {
+        "is_defective": false,
+        "slot": "R3C3"
+      },
+      "bbox": [
+        382,
+        367,
+        428,
+        393
+      ],
+      "category": "component",
+      "center": [
+        405.0,
+        380.0
+      ],
+      "center_norm": [
+        0.6328,
+        0.7917
+      ],
+      "class_name": "ic",
+      "defect_type": null,
+      "object_id": "IC-11",
+      "orientation_deg": 0.0,
+      "region": "bottom-right",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 576,
+      "attributes": {
+        "is_defective": false,
+        "slot": "R3C4"
+      },
+      "bbox": [
+        517,
+        372,
+        553,
+        388
+      ],
+      "category": "component",
+      "center": [
+        535.0,
+        380.0
+      ],
+      "center_norm": [
+        0.8359,
+        0.7917
+      ],
+      "class_name": "diode",
+      "defect_type": null,
+      "object_id": "DI-12",
+      "orientation_deg": 0.0,
+      "region": "bottom-right",
+      "severity": "none",
+      "visibility": 1.0
+    }
+  ],
+  "rendering_params": {
+    "cols": 4,
+    "defect_density": 0.5,
+    "rows": 3
+  },
+  "scene_id": "pcb_2027_640x480",
+  "seed": 2027,
+  "width": 640
+}

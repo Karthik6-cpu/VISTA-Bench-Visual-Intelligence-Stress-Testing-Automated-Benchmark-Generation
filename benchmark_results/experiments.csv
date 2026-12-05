@@ -1,0 +1,13 @@
+experiment,variable,value,scenes,questions,accuracy,provider
+contrast_vs_accuracy,difficulty,easy,10,40,0.8,mock
+contrast_vs_accuracy,difficulty,medium,10,40,0.8,mock
+contrast_vs_accuracy,difficulty,hard,10,38,0.7895,mock
+occlusion_vs_counting,occlusion_level,0.0,10,10,0.8,mock
+occlusion_vs_counting,occlusion_level,0.25,10,10,0.8,mock
+occlusion_vs_counting,occlusion_level,0.5,10,10,0.8,mock
+resolution_vs_localization,resolution,320x240,10,10,0.8,mock
+resolution_vs_localization,resolution,640x480,10,10,0.8,mock
+resolution_vs_localization,resolution,1024x768,10,10,0.8,mock
+density_vs_counting,defect_density,0.2,10,10,0.8,mock
+density_vs_counting,defect_density,0.5,10,10,0.8,mock
+density_vs_counting,defect_density,0.9,10,10,0.8,mock

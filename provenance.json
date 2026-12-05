@@ -1,0 +1,15 @@
+{
+  "project": "VISTA-Bench",
+  "full_name": "Visual Intelligence Stress-Testing & Automated Benchmark Generation",
+  "hackathon": "Innodata AI Hackathon - Track 2: Visual Task Factory",
+  "harbor_target_version": "0.25.x",
+  "upstream_repository": {
+    "name": "pallets/click",
+    "url": "https://github.com/pallets/click.git",
+    "branch": "main",
+    "baseline_commit_sha": "08b803cf32ceb2ae6a772c62d5da42757a897d44",
+    "preserved_path": "upstream/click",
+    "maintainer_endorsement": false
+  },
+  "python_version": "3.13.9"
+}

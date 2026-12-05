@@ -1,0 +1,366 @@
+{
+  "checksum": "8d96a0b7289028317400f04b462da5e2ff63940706f9a8350a5500a4975ccff2",
+  "difficulty": "hard",
+  "family": "inventory",
+  "generator_version": "1.0.0",
+  "height": 480,
+  "image_path": "C:\\Users\\raman\\OneDrive\\Documents\\Desktop\\cartoonization-robustness\\vista-bench\\datasets\\images\\inventory_2026_640x480.png",
+  "objects": [
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 1,
+        "shelf_row": 1
+      },
+      "bbox": [
+        54,
+        52,
+        166,
+        160
+      ],
+      "category": "defect",
+      "center": [
+        110.0,
+        106.0
+      ],
+      "center_norm": [
+        0.1719,
+        0.2208
+      ],
+      "class_name": "storage_box",
+      "defect_type": "empty_slot",
+      "object_id": "BIN-01",
+      "orientation_deg": 0.0,
+      "region": "top-left",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 2,
+        "shelf_row": 1
+      },
+      "bbox": [
+        194,
+        52,
+        306,
+        160
+      ],
+      "category": "component",
+      "center": [
+        250.0,
+        106.0
+      ],
+      "center_norm": [
+        0.3906,
+        0.2208
+      ],
+      "class_name": "storage_box",
+      "defect_type": null,
+      "object_id": "BIN-02",
+      "orientation_deg": 0.0,
+      "region": "top-left",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 3,
+        "shelf_row": 1
+      },
+      "bbox": [
+        334,
+        52,
+        446,
+        160
+      ],
+      "category": "defect",
+      "center": [
+        390.0,
+        106.0
+      ],
+      "center_norm": [
+        0.6094,
+        0.2208
+      ],
+      "class_name": "storage_box",
+      "defect_type": "misplaced_box",
+      "object_id": "BIN-03",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 4,
+        "shelf_row": 1
+      },
+      "bbox": [
+        474,
+        52,
+        586,
+        160
+      ],
+      "category": "defect",
+      "center": [
+        530.0,
+        106.0
+      ],
+      "center_norm": [
+        0.8281,
+        0.2208
+      ],
+      "class_name": "storage_box",
+      "defect_type": "damaged_label",
+      "object_id": "BIN-04",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 1,
+        "shelf_row": 2
+      },
+      "bbox": [
+        54,
+        185,
+        166,
+        293
+      ],
+      "category": "component",
+      "center": [
+        110.0,
+        239.0
+      ],
+      "center_norm": [
+        0.1719,
+        0.4979
+      ],
+      "class_name": "storage_box",
+      "defect_type": null,
+      "object_id": "BIN-05",
+      "orientation_deg": 0.0,
+      "region": "top-left",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 2,
+        "shelf_row": 2
+      },
+      "bbox": [
+        194,
+        185,
+        306,
+        293
+      ],
+      "category": "defect",
+      "center": [
+        250.0,
+        239.0
+      ],
+      "center_norm": [
+        0.3906,
+        0.4979
+      ],
+      "class_name": "storage_box",
+      "defect_type": "damaged_label",
+      "object_id": "BIN-06",
+      "orientation_deg": 0.0,
+      "region": "top-left",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 3,
+        "shelf_row": 2
+      },
+      "bbox": [
+        334,
+        185,
+        446,
+        293
+      ],
+      "category": "component",
+      "center": [
+        390.0,
+        239.0
+      ],
+      "center_norm": [
+        0.6094,
+        0.4979
+      ],
+      "class_name": "storage_box",
+      "defect_type": null,
+      "object_id": "BIN-07",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 4,
+        "shelf_row": 2
+      },
+      "bbox": [
+        474,
+        185,
+        586,
+        293
+      ],
+      "category": "defect",
+      "center": [
+        530.0,
+        239.0
+      ],
+      "center_norm": [
+        0.8281,
+        0.4979
+      ],
+      "class_name": "storage_box",
+      "defect_type": "empty_slot",
+      "object_id": "BIN-08",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 1,
+        "shelf_row": 3
+      },
+      "bbox": [
+        54,
+        318,
+        166,
+        426
+      ],
+      "category": "component",
+      "center": [
+        110.0,
+        372.0
+      ],
+      "center_norm": [
+        0.1719,
+        0.775
+      ],
+      "class_name": "storage_box",
+      "defect_type": null,
+      "object_id": "BIN-09",
+      "orientation_deg": 0.0,
+      "region": "bottom-left",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 2,
+        "shelf_row": 3
+      },
+      "bbox": [
+        194,
+        318,
+        306,
+        426
+      ],
+      "category": "component",
+      "center": [
+        250.0,
+        372.0
+      ],
+      "center_norm": [
+        0.3906,
+        0.775
+      ],
+      "class_name": "storage_box",
+      "defect_type": null,
+      "object_id": "BIN-10",
+      "orientation_deg": 0.0,
+      "region": "bottom-left",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 3,
+        "shelf_row": 3
+      },
+      "bbox": [
+        334,
+        318,
+        446,
+        426
+      ],
+      "category": "component",
+      "center": [
+        390.0,
+        372.0
+      ],
+      "center_norm": [
+        0.6094,
+        0.775
+      ],
+      "class_name": "storage_box",
+      "defect_type": null,
+      "object_id": "BIN-11",
+      "orientation_deg": 0.0,
+      "region": "bottom-right",
+      "severity": "none",
+      "visibility": 1.0
+    },
+    {
+      "area": 12096,
+      "attributes": {
+        "shelf_col": 4,
+        "shelf_row": 3
+      },
+      "bbox": [
+        474,
+        318,
+        586,
+        426
+      ],
+      "category": "component",
+      "center": [
+        530.0,
+        372.0
+      ],
+      "center_norm": [
+        0.8281,
+        0.775
+      ],
+      "class_name": "storage_box",
+      "defect_type": null,
+      "object_id": "BIN-12",
+      "orientation_deg": 0.0,
+      "region": "bottom-right",
+      "severity": "none",
+      "visibility": 1.0
+    }
+  ],
+  "rendering_params": {
+    "cols": 4,
+    "defect_density": 0.5,
+    "rows": 3
+  },
+  "scene_id": "inventory_2026_640x480",
+  "seed": 2026,
+  "width": 640
+}

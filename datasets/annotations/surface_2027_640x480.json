@@ -1,0 +1,158 @@
+{
+  "checksum": "e8450161e56b7d3a70861738df3b8ce30733f87dc273e21fce8b4b7842de84e9",
+  "difficulty": "medium",
+  "family": "surface",
+  "generator_version": "1.0.0",
+  "height": 480,
+  "image_path": "datasets\\images\\surface_2027_640x480.png",
+  "objects": [
+    {
+      "area": 645,
+      "attributes": {
+        "material": "ceramic_white"
+      },
+      "bbox": [
+        492,
+        406,
+        535,
+        421
+      ],
+      "category": "defect",
+      "center": [
+        513.5,
+        413.5
+      ],
+      "center_norm": [
+        0.8023,
+        0.8615
+      ],
+      "class_name": "hairline_crack",
+      "defect_type": "hairline_crack",
+      "object_id": "DEF-01",
+      "orientation_deg": 0.0,
+      "region": "bottom-right",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 1027,
+      "attributes": {
+        "material": "ceramic_white"
+      },
+      "bbox": [
+        503,
+        183,
+        516,
+        262
+      ],
+      "category": "defect",
+      "center": [
+        509.5,
+        222.5
+      ],
+      "center_norm": [
+        0.7961,
+        0.4635
+      ],
+      "class_name": "hairline_crack",
+      "defect_type": "hairline_crack",
+      "object_id": "DEF-02",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 576,
+      "attributes": {
+        "material": "ceramic_white"
+      },
+      "bbox": [
+        248,
+        98,
+        272,
+        122
+      ],
+      "category": "defect",
+      "center": [
+        260.0,
+        110.0
+      ],
+      "center_norm": [
+        0.4062,
+        0.2292
+      ],
+      "class_name": "pitting",
+      "defect_type": "pitting",
+      "object_id": "DEF-03",
+      "orientation_deg": 0.0,
+      "region": "top-left",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 1024,
+      "attributes": {
+        "material": "ceramic_white"
+      },
+      "bbox": [
+        485,
+        220,
+        517,
+        252
+      ],
+      "category": "defect",
+      "center": [
+        501.0,
+        236.0
+      ],
+      "center_norm": [
+        0.7828,
+        0.4917
+      ],
+      "class_name": "pitting",
+      "defect_type": "pitting",
+      "object_id": "DEF-04",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 1215,
+      "attributes": {
+        "material": "ceramic_white"
+      },
+      "bbox": [
+        215,
+        402,
+        260,
+        429
+      ],
+      "category": "defect",
+      "center": [
+        237.5,
+        415.5
+      ],
+      "center_norm": [
+        0.3711,
+        0.8656
+      ],
+      "class_name": "hairline_crack",
+      "defect_type": "hairline_crack",
+      "object_id": "DEF-05",
+      "orientation_deg": 0.0,
+      "region": "bottom-left",
+      "severity": "high",
+      "visibility": 1.0
+    }
+  ],
+  "rendering_params": {
+    "defect_density": 0.5,
+    "material": "ceramic_white",
+    "occlusion_level": 0.0
+  },
+  "scene_id": "surface_2027_640x480",
+  "seed": 2027,
+  "width": 640
+}

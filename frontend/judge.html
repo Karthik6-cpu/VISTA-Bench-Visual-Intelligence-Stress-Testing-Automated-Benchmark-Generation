@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VISTA-Bench Judge Mode — Experience How Visual Intelligence Is Tested</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+  <header class="bg-white border-b border-slate-200 px-6 py-4 flex items-center justify-between sticky top-0 z-20">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 rounded-lg bg-teal-600 text-white flex items-center justify-center font-bold">V</div>
+      <div>
+        <h1 class="text-base font-semibold text-slate-900">VISTA-Bench — Judge Mode</h1>
+        <p class="text-xs text-slate-500">Experience how visual intelligence is tested.</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-3 text-xs">
+      <a href="/" class="px-3 py-1.5 rounded-lg border border-slate-300 text-slate-700 hover:bg-slate-100">Full Research Dashboard</a>
+      <span class="px-2.5 py-1 rounded-full bg-teal-50 text-teal-700 border border-teal-200 font-medium">Presentation Ready</span>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-8 space-y-8">
+    <!-- Family Selector -->
+    <section class="bg-white rounded-xl border border-slate-200 p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div>
+        <h2 class="text-sm font-semibold text-slate-900">1. Select Industrial Scene Family</h2>
+        <p class="text-xs text-slate-500">All scenes and reference answers are generated deterministically from pre-render annotations.</p>
+      </div>
+      <div class="flex flex-wrap gap-2" id="family-btns">
+        <button onclick="loadFamily('surface')" data-fam="surface" class="fam-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-teal-600 text-white">Surface Inspection</button>
+        <button onclick="loadFamily('pcb')" data-fam="pcb" class="fam-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-700">PCB Inspection</button>
+        <button onclick="loadFamily('assembly')" data-fam="assembly" class="fam-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-700">Mechanical Assembly</button>
+        <button onclick="loadFamily('inventory')" data-fam="inventory" class="fam-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-700">Inventory</button>
+      </div>
+    </section>
+
+    <!-- Interactive Challenge + Integrity Panel -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="lg:col-span-2 bg-white rounded-xl border border-slate-200 p-5 space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="text-sm font-semibold text-slate-900">2. Visual Intelligence Challenge</h3>
+          <span id="q-cap" class="text-xs px-2 py-0.5 rounded bg-blue-50 text-blue-700 font-mono"></span>
+        </div>
+        <img id="scene-img" src="" alt="Generated Industrial Scene" class="w-full rounded-lg border border-slate-200 bg-slate-100 max-h-96 object-contain" />
+        <div class="p-4 rounded-lg bg-slate-50 border border-slate-200">
+          <div class="text-xs text-slate-500 uppercase tracking-wider mb-1">Question</div>
+          <div id="q-prompt" class="text-sm font-medium text-slate-900"></div>
+        </div>
+        <div class="flex gap-2">
+          <input id="judge-input" type="text" placeholder="Enter your answer..." class="flex-1 border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+          <button onclick="revealAnswer()" class="bg-teal-600 hover:bg-teal-700 text-white text-sm font-medium px-4 py-2 rounded-lg">Check &amp; Reveal</button>
+        </div>
+        <div id="reveal-box" class="hidden p-4 rounded-lg border text-xs space-y-1"></div>
+      </div>
+
+      <!-- Benchmark Integrity Panel -->
+      <div class="bg-white rounded-xl border border-slate-200 p-5 space-y-3">
+        <h3 class="text-sm font-semibold text-slate-900">3. Benchmark Integrity Panel</h3>
+        <div id="integrity-panel" class="space-y-2 text-xs"></div>
+        <div class="p-3 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 text-xs mt-4">
+          <strong>Harbor Status:</strong> Packages are <em>structurally validated</em> (v0.25.x). Container execution is not verified on this host (Docker/Harbor CLI unavailable).
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Value Explainer -->
+    <section class="bg-white rounded-xl border border-slate-200 p-6">
+      <h3 class="text-sm font-semibold text-slate-900 mb-3">4. Why VISTA-Bench Matters</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-600">
+        <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+          <strong class="text-slate-900 block mb-1">Beyond Image Classification</strong>
+          Industrial QA requires counting, localization, spatial comparison, and absence detection—not just global labels.
+        </div>
+        <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+          <strong class="text-slate-900 block mb-1">Independent Ground Truth</strong>
+          Reference answers are computed deterministically from pre-render <code>SceneAnnotation</code> metadata, never by an evaluated VLM.
+        </div>
+        <div class="p-3 rounded-lg bg-slate-50 border border-slate-200">
+          <strong class="text-slate-900 block mb-1">Controlled Stress-Testing</strong>
+          Varying contrast, occlusion, resolution, and density isolates exact visual failure modes.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let currentData = null;
+
+    async function loadFamily(family) {
+      document.querySelectorAll('.fam-btn').forEach(b => {
+        const active = b.dataset.fam === family;
+        b.className = `fam-btn px-3 py-1.5 rounded-lg text-xs font-medium ${active ? 'bg-teal-600 text-white' : 'bg-slate-100 text-slate-700'}`;
+      });
+      document.getElementById('reveal-box').classList.add('hidden');
+      document.getElementById('judge-input').value = '';
+
+      const res = await fetch('/api/scenes/generate', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({family, seed: 2026, difficulty: 'medium', defect_density: 0.5, occlusion_level: 0.0})
+      });
+      currentData = await res.json();
+      const q = currentData.questions[0];
+      const s = currentData.scene;
+
+      document.getElementById('scene-img').src = currentData.image_url;
+      document.getElementById('q-cap').textContent = q.capability;
+      document.getElementById('q-prompt').textContent = q.prompt;
+
+      document.getElementById('integrity-panel').innerHTML = [
+        ['Scene ID', s.scene_id],
+        ['Family', s.family],
+        ['Seed', s.seed],
+        ['Dimensions', `${s.width}x${s.height}`],
+        ['Difficulty', s.difficulty],
+        ['Objects', s.objects.length],
+        ['Question Type', q.capability],
+        ['Calculation Method', q.calculation_method],
+        ['Ground Truth', 'Verified from SceneAnnotation']
+      ].map(([k, v]) => `<div class="flex justify-between border-b border-slate-100 pb-1"><span class="text-slate-500">${k}</span><span class="font-mono text-slate-800">${v}</span></div>`).join('');
+    }
+
+    function revealAnswer() {
+      if (!currentData) return;
+      const q = currentData.questions[0];
+      const userAns = document.getElementById('judge-input').value.trim();
+      const refStr = String(q.reference_answer);
+      const match = userAns.toLowerCase() === refStr.toLowerCase();
+      const box = document.getElementById('reveal-box');
+      box.className = `p-4 rounded-lg border text-xs space-y-1 ${match ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-blue-50 border-blue-200 text-blue-900'}`;
+      box.innerHTML = `
+        <div><strong>Your Answer:</strong> <code>${userAns || '(none)'}</code></div>
+        <div><strong>Reference Answer:</strong> <code>${refStr}</code></div>
+        <div><strong>Calculation Method:</strong> <code>${q.calculation_method}</code></div>
+      `;
+      box.classList.remove('hidden');
+    }
+
+    loadFamily('surface');
+  </script>
+</body>
+</html>

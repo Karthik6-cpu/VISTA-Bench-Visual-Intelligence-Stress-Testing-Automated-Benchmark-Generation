@@ -1,0 +1,158 @@
+{
+  "checksum": "1248bac15639cc7f866801d4409eaa0447b5199f143c02fb36528372eceb87eb",
+  "difficulty": "medium",
+  "family": "surface",
+  "generator_version": "1.0.0",
+  "height": 480,
+  "image_path": "datasets\\images\\surface_2026_640x480.png",
+  "objects": [
+    {
+      "area": 3312,
+      "attributes": {
+        "material": "coated_dark"
+      },
+      "bbox": [
+        150,
+        87,
+        198,
+        156
+      ],
+      "category": "defect",
+      "center": [
+        174.0,
+        121.5
+      ],
+      "center_norm": [
+        0.2719,
+        0.2531
+      ],
+      "class_name": "hairline_crack",
+      "defect_type": "hairline_crack",
+      "object_id": "DEF-01",
+      "orientation_deg": 0.0,
+      "region": "top-left",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 952,
+      "attributes": {
+        "material": "coated_dark"
+      },
+      "bbox": [
+        474,
+        146,
+        502,
+        180
+      ],
+      "category": "defect",
+      "center": [
+        488.0,
+        163.0
+      ],
+      "center_norm": [
+        0.7625,
+        0.3396
+      ],
+      "class_name": "dent",
+      "defect_type": "dent",
+      "object_id": "DEF-02",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 1504,
+      "attributes": {
+        "material": "coated_dark"
+      },
+      "bbox": [
+        482,
+        266,
+        576,
+        282
+      ],
+      "category": "defect",
+      "center": [
+        529.0,
+        274.0
+      ],
+      "center_norm": [
+        0.8266,
+        0.5708
+      ],
+      "class_name": "scratch",
+      "defect_type": "scratch",
+      "object_id": "DEF-03",
+      "orientation_deg": 0.0,
+      "region": "bottom-right",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 2464,
+      "attributes": {
+        "material": "coated_dark"
+      },
+      "bbox": [
+        418,
+        228,
+        462,
+        284
+      ],
+      "category": "defect",
+      "center": [
+        440.0,
+        256.0
+      ],
+      "center_norm": [
+        0.6875,
+        0.5333
+      ],
+      "class_name": "corrosion_patch",
+      "defect_type": "corrosion_patch",
+      "object_id": "DEF-04",
+      "orientation_deg": 0.0,
+      "region": "bottom-right",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 2660,
+      "attributes": {
+        "material": "coated_dark"
+      },
+      "bbox": [
+        153,
+        62,
+        223,
+        100
+      ],
+      "category": "defect",
+      "center": [
+        188.0,
+        81.0
+      ],
+      "center_norm": [
+        0.2938,
+        0.1688
+      ],
+      "class_name": "corrosion_patch",
+      "defect_type": "corrosion_patch",
+      "object_id": "DEF-05",
+      "orientation_deg": 0.0,
+      "region": "top-left",
+      "severity": "high",
+      "visibility": 1.0
+    }
+  ],
+  "rendering_params": {
+    "defect_density": 0.5,
+    "material": "coated_dark",
+    "occlusion_level": 0.0
+  },
+  "scene_id": "surface_2026_640x480",
+  "seed": 2026,
+  "width": 640
+}

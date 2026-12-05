@@ -1,0 +1,158 @@
+{
+  "checksum": "2e61e599a16111703390de368a13237b4202e31326c284f84ba3e0922ca0b460",
+  "difficulty": "medium",
+  "family": "surface",
+  "generator_version": "1.0.0",
+  "height": 480,
+  "image_path": "C:\\Users\\raman\\OneDrive\\Documents\\Desktop\\cartoonization-robustness\\vista-bench\\datasets\\images\\surface_9001_640x480.png",
+  "objects": [
+    {
+      "area": 3348,
+      "attributes": {
+        "material": "brushed_steel"
+      },
+      "bbox": [
+        81,
+        139,
+        143,
+        193
+      ],
+      "category": "defect",
+      "center": [
+        112.0,
+        166.0
+      ],
+      "center_norm": [
+        0.175,
+        0.3458
+      ],
+      "class_name": "corrosion_patch",
+      "defect_type": "corrosion_patch",
+      "object_id": "DEF-01",
+      "orientation_deg": 0.0,
+      "region": "top-left",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 720,
+      "attributes": {
+        "material": "brushed_steel"
+      },
+      "bbox": [
+        395,
+        88,
+        435,
+        106
+      ],
+      "category": "defect",
+      "center": [
+        415.0,
+        97.0
+      ],
+      "center_norm": [
+        0.6484,
+        0.2021
+      ],
+      "class_name": "scratch",
+      "defect_type": "scratch",
+      "object_id": "DEF-02",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 3328,
+      "attributes": {
+        "material": "brushed_steel"
+      },
+      "bbox": [
+        401,
+        127,
+        465,
+        179
+      ],
+      "category": "defect",
+      "center": [
+        433.0,
+        153.0
+      ],
+      "center_norm": [
+        0.6766,
+        0.3187
+      ],
+      "class_name": "hairline_crack",
+      "defect_type": "hairline_crack",
+      "object_id": "DEF-03",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "high",
+      "visibility": 1.0
+    },
+    {
+      "area": 740,
+      "attributes": {
+        "material": "brushed_steel"
+      },
+      "bbox": [
+        210,
+        362,
+        220,
+        436
+      ],
+      "category": "defect",
+      "center": [
+        215.0,
+        399.0
+      ],
+      "center_norm": [
+        0.3359,
+        0.8313
+      ],
+      "class_name": "hairline_crack",
+      "defect_type": "hairline_crack",
+      "object_id": "DEF-04",
+      "orientation_deg": 0.0,
+      "region": "bottom-left",
+      "severity": "medium",
+      "visibility": 1.0
+    },
+    {
+      "area": 368,
+      "attributes": {
+        "material": "brushed_steel"
+      },
+      "bbox": [
+        363,
+        132,
+        409,
+        140
+      ],
+      "category": "defect",
+      "center": [
+        386.0,
+        136.0
+      ],
+      "center_norm": [
+        0.6031,
+        0.2833
+      ],
+      "class_name": "scratch",
+      "defect_type": "scratch",
+      "object_id": "DEF-05",
+      "orientation_deg": 0.0,
+      "region": "top-right",
+      "severity": "low",
+      "visibility": 1.0
+    }
+  ],
+  "rendering_params": {
+    "defect_density": 0.5,
+    "material": "brushed_steel",
+    "occlusion_level": 0.0
+  },
+  "scene_id": "surface_9001_640x480",
+  "seed": 9001,
+  "width": 640
+}

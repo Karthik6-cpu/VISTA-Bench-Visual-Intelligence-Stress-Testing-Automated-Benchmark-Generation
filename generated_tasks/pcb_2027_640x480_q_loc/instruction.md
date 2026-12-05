@@ -1,0 +1,10 @@
+# Visual Inspection Task: pcb_2027_640x480_q_loc
+
+**Image**: `/app/scene.png` (640x480, family: `pcb`)
+**Capability**: `visual_localization`
+
+## Question
+Identify the approximate center pixel coordinates [x, y] of the largest visible defect in the image.
+
+## Output Format
+Write your final answer to `/app/answer.txt`.
